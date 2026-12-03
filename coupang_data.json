@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 23:45",
+  "last_updated": "2026-12-04 00:20",
   "accounts": {
     "미리토퍼": {
-      "current_amount": 1494440,
+      "current_amount": 10500,
       "history": [
         {
           "time": "2026-06-15 12:18",
@@ -14879,6 +14879,10 @@
         {
           "time": "2026-12-03 23:20",
           "amount": 1494440
+        },
+        {
+          "time": "2026-12-04 00:20",
+          "amount": 10500
         }
       ]
     },
@@ -28697,7 +28701,7 @@
     }
   },
   "sales_data": {
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "미리토퍼": [
       {
         "date": "03/08",
@@ -30165,9 +30169,15 @@
       },
       {
         "date": "12/02",
-        "rocket_growth": 1321650,
+        "rocket_growth": 1343250,
         "seller_delivery": 382690,
-        "total": 1704340
+        "total": 1725940
+      },
+      {
+        "date": "12/03",
+        "rocket_growth": 1600040,
+        "seller_delivery": 374640,
+        "total": 1974680
       }
     ],
     "몽몽토퍼": [
@@ -31250,6 +31260,12 @@
         "rocket_growth": 489790,
         "seller_delivery": 11500,
         "total": 501290
+      },
+      {
+        "date": "12/03",
+        "rocket_growth": 530310,
+        "seller_delivery": 0,
+        "total": 530310
       }
     ]
   },
