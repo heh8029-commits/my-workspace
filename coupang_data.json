@@ -33443,7 +33443,8 @@
     },
     "12/04": {
       "cpAdCost": 333326,
-      "mongCpAdCost": 90660
+      "mongCpAdCost": 90660,
+      "naverSearchAd": 19387
     }
   },
   "ad_performance": {
