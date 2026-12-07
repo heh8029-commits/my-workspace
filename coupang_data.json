@@ -33829,35 +33829,42 @@
     "11/30": {
       "cpAdCost": 245978,
       "mongCpAdCost": 47934,
-      "naverSearchAd": 17697
+      "naverSearchAd": 17697,
+      "naverSales": 591500
     },
     "12/01": {
       "cpAdCost": 286487,
       "mongCpAdCost": 73764,
-      "naverSearchAd": 20224
+      "naverSearchAd": 20224,
+      "naverSales": 386500
     },
     "12/02": {
       "cpAdCost": 336901,
-      "naverSearchAd": 18125
+      "naverSearchAd": 18125,
+      "naverSales": 362700
     },
     "12/03": {
       "cpAdCost": 370149,
       "mongCpAdCost": 84935,
-      "naverSearchAd": 19749
+      "naverSearchAd": 19749,
+      "naverSales": 716800
     },
     "12/04": {
       "cpAdCost": 333326,
       "mongCpAdCost": 90660,
-      "naverSearchAd": 19387
+      "naverSearchAd": 19387,
+      "naverSales": 335200
     },
     "12/05": {
       "cpAdCost": 256120,
       "mongCpAdCost": 57643,
-      "naverSearchAd": 9608
+      "naverSearchAd": 9608,
+      "naverSales": 140700
     },
     "12/06": {
       "cpAdCost": 277244,
-      "mongCpAdCost": 45562
+      "mongCpAdCost": 45562,
+      "naverSales": 109700
     }
   },
   "ad_performance": {
