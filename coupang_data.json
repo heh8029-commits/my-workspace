@@ -35092,7 +35092,8 @@
     "12/12": {
       "cpAdCost": 274883,
       "mongCpAdCost": 46579,
-      "naverSales": 167900
+      "naverSales": 167900,
+      "naverSearchAd": 11611
     }
   },
   "ad_performance": {
