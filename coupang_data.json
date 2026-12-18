@@ -16335,7 +16335,7 @@
       ]
     },
     "몽몽토퍼": {
-      "current_amount": 41300,
+      "current_amount": 30800,
       "history": [
         {
           "time": "2026-06-15 12:18",
@@ -31536,10 +31536,6 @@
         {
           "time": "2026-12-19 06:45",
           "amount": 30800
-        },
-        {
-          "time": "2026-12-19 07:20",
-          "amount": 41300
         }
       ]
     }
@@ -34295,12 +34291,6 @@
   },
   "run_log": [
     {
-      "time": "2026-10-26 02:20",
-      "account": "미리토퍼",
-      "status": "fail",
-      "reason": "로그인 폼 없음"
-    },
-    {
       "time": "2026-10-26 02:45",
       "account": "몽몽토퍼",
       "status": "fail",
@@ -34893,6 +34883,12 @@
       "account": "몽몽토퍼",
       "status": "fail",
       "reason": "매출금액 못 찾음 (페이지 구조/로딩 문제 추정)"
+    },
+    {
+      "time": "2026-12-19 07:20",
+      "account": "몽몽토퍼",
+      "status": "fail",
+      "reason": "예외: Page.wait_for_timeout: Target page, context or browser has been closed"
     }
   ],
   "ad_data": {
