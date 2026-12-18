@@ -1733,7 +1733,6 @@ body.mobile-view .exp-td-amt { min-width: 72px; }
         <div style="display:flex;gap:8px">
           <button type="button" onclick="setCsAuthor('수')" class="cs-author-btn" data-author="수" style="width:38px;height:38px;border-radius:50%;border:2.5px solid #a0c8f8;background:#a0c8f8;color:white;font-size:.9rem;font-weight:900;cursor:pointer;transition:all .15s;box-shadow:0 0 0 3px rgba(160,200,248,.4)">수</button>
           <button type="button" onclick="setCsAuthor('은')" class="cs-author-btn" data-author="은" style="width:38px;height:38px;border-radius:50%;border:2.5px solid #f7a8c0;background:white;color:#c04070;font-size:.9rem;font-weight:900;cursor:pointer;transition:all .15s">은</button>
-          <button type="button" onclick="setCsAuthor('민')" class="cs-author-btn" data-author="민" style="width:38px;height:38px;border-radius:50%;border:2.5px solid #b0e8c0;background:white;color:#3dbb8f;font-size:.9rem;font-weight:900;cursor:pointer;transition:all .15s">민</button>
         </div>
         <label style="display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:12px;border:2px solid #d0dff8;background:#f8fbff;cursor:pointer;margin-left:auto">
           <input type="checkbox" id="cs-vendor-check" onchange="csVendorToggle(this.checked)" style="width:17px;height:17px;accent-color:#4a80d0;cursor:pointer">
@@ -9931,7 +9930,7 @@ function csEditOpen(id) {
   var AUTH_BD     = {'은':'#f7a8c0', '수':'#a0c8f8', '민':'#b0e8c0'};
   var authRow = document.createElement('div');
   authRow.style.cssText = 'display:flex;gap:8px;justify-content:center;margin-bottom:2px';
-  ['수','은','민'].forEach(function(a){
+  ['수','은'].forEach(function(a){ // 민 빠짐 (황 12/18)
     var ab = document.createElement('button');
     ab.type = 'button';
     ab.textContent = a;
@@ -10128,7 +10127,7 @@ function renderCsShare() {
       chkWrap.appendChild(cpyBtn);
     } else {
       // CS: 수/민 이름 체크
-      ['은','수','민'].forEach(function(name){
+      ['은','수'].forEach(function(name){ // 민 빠짐 (황 12/18)
         if (name===(it.author||'')) return;
         var lbl = document.createElement('label');
         lbl.style.cssText = 'display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer';
@@ -10144,7 +10143,7 @@ function renderCsShare() {
             var idx=item.confirmed.indexOf(n);
             if(c.checked){if(idx===-1)item.confirmed.push(n);}
             else{if(idx!==-1)item.confirmed.splice(idx,1);}
-            var others=['은','수','민'].filter(function(x){return x!==(item.author||'');});
+            var others=['은','수'].filter(function(x){return x!==(item.author||'');});
             item.done=others.length>0&&others.every(function(x){return item.confirmed.indexOf(x)!==-1;});
           });
         }; })(it.id,name,chk);
