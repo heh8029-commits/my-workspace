@@ -36883,22 +36883,26 @@
     "12/18": {
       "cpAdCost": 493267,
       "naverSearchAd": 31340,
-      "mongCpAdCost": 75255
+      "mongCpAdCost": 75255,
+      "naverSales": 316700
     },
     "12/19": {
       "cpAdCost": 362206,
       "mongCpAdCost": 33591,
-      "naverSearchAd": 24709
+      "naverSearchAd": 24709,
+      "naverSales": 214700
     },
     "12/20": {
       "cpAdCost": 463242,
       "mongCpAdCost": 37472,
-      "naverSearchAd": 24173
+      "naverSearchAd": 24173,
+      "naverSales": 249700
     },
     "12/21": {
       "cpAdCost": 549359,
       "mongCpAdCost": 67151,
-      "naverSearchAd": 36888
+      "naverSearchAd": 36888,
+      "naverSales": 1099500
     }
   },
   "ad_performance": {
