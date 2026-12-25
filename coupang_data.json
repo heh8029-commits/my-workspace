@@ -37475,7 +37475,8 @@
     "12/24": {
       "cpAdCost": 463897,
       "mongCpAdCost": 65415,
-      "naverSales": 623830
+      "naverSales": 623830,
+      "naverSearchAd": 29845
     }
   },
   "ad_performance": {
