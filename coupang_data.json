@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 09:20",
+  "last_updated": "2026-12-27 09:45",
   "accounts": {
     "미리토퍼": {
       "current_amount": 145130,
@@ -35815,12 +35815,6 @@
   },
   "run_log": [
     {
-      "time": "2026-11-02 02:45",
-      "account": "몽몽토퍼",
-      "status": "fail",
-      "reason": "예외: 'PlaywrightContextManager' object has no attribute '_playwright'"
-    },
-    {
       "time": "2026-11-02 03:20",
       "account": "미리토퍼",
       "status": "fail",
@@ -36410,6 +36404,12 @@
     },
     {
       "time": "2026-12-27 08:45",
+      "account": "몽몽토퍼",
+      "status": "fail",
+      "reason": "매출금액 못 찾음 (페이지 구조/로딩 문제 추정)"
+    },
+    {
+      "time": "2026-12-27 09:45",
       "account": "몽몽토퍼",
       "status": "fail",
       "reason": "매출금액 못 찾음 (페이지 구조/로딩 문제 추정)"
